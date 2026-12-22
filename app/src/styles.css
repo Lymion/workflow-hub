@@ -87,6 +87,10 @@
 :root[data-theme="glass"][data-window="acrylic"] body { background: rgba(0,0,0,.12); }
 :root[data-theme="glass"] .bench { background: rgba(255,255,255,.06); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); }
 :root[data-theme="glass"] .gl-tag, :root[data-theme="glass"] .gl-card, :root[data-theme="glass"] .gl-pin, :root[data-theme="glass"] .bench-seg, :root[data-theme="glass"] .bench-tools, :root[data-theme="glass"] .bench-hint { backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); }
+/* pop-ups frost the page behind them, so its text doesn't show through */
+:root[data-theme="glass"] .cmdk, :root[data-theme="glass"] .menu, :root[data-theme="glass"] .pop, :root[data-theme="glass"] .tip, :root[data-theme="glass"] .toast, :root[data-theme="glass"] #pinPop { backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); }
+/* blur can't hide the page in a see-through (acrylic) window, or from inside the sidebar's own blur: near-solid there */
+:root[data-theme="glass"] .spend-pop, :root[data-theme="glass"][data-window="acrylic"] .cmdk, :root[data-theme="glass"][data-window="acrylic"] .menu, :root[data-theme="glass"][data-window="acrylic"] .pop, :root[data-theme="glass"][data-window="acrylic"] .tip, :root[data-theme="glass"][data-window="acrylic"] .toast, :root[data-theme="glass"][data-window="acrylic"] #pinPop { background: rgba(40,40,42,.97); }
 
 @layer base {
   html, body, #root { height: 100%; }
@@ -194,7 +198,7 @@
   .kt[aria-checked="true"] { background: color-mix(in srgb, var(--accent) 7%, var(--surface-solid)); box-shadow: var(--hl), 0 0 0 2px var(--accent), var(--shadow-1); }
   .kt[aria-disabled="true"] { opacity: .45; cursor: not-allowed; }
   .kt .g { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; flex: none; font: 700 12px theme("fontFamily.sans"); color: #fff; box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 2px 6px -2px rgba(0,0,0,.25); }
-  .kt .ck { position: absolute; top: 10px; right: 10px; width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--label-3); display: grid; place-items: center; color: #fff; transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out); }
+  .kt .ck { position: absolute; top: 10px; right: 10px; width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--label-3); display: grid; place-items: center; color: var(--on-accent); transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out); }
   .kt .ck svg { width: 11px; height: 11px; fill: none; stroke: currentColor; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 24; stroke-dashoffset: 24; transition: stroke-dashoffset 200ms var(--ease-out); }
   .kt[aria-checked="true"] .ck { background: var(--accent); border-color: var(--accent); }
   .kt[aria-checked="true"] .ck svg { stroke-dashoffset: 0; }
@@ -240,4 +244,5 @@
 }
 @media (prefers-reduced-transparency: reduce) {
   .card, .kt { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--surface-solid); }
+  :root[data-theme="glass"] .cmdk, :root[data-theme="glass"] .menu, :root[data-theme="glass"] .pop, :root[data-theme="glass"] .tip, :root[data-theme="glass"] .toast, :root[data-theme="glass"] #pinPop, :root[data-theme="glass"] .spend-pop { backdrop-filter: none; -webkit-backdrop-filter: none; background: #28282A !important; }
 }

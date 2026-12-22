@@ -6,7 +6,8 @@ Each update the Windows installer delivers has a higher version, so it installs 
 
 - **Stylised parts:** cel shading with heavy ink outlines on every part and board, and more detail: printed labels (SG90, MG996R, HC-SR04, L298N, OLED…), servo horn holes and screws, heatsink fins and terminal screws on the L298N, a vented grille on the DHT22, mounting holes, and the buzzer as a small module with its own header.
 - **Jumper wires:** every wire now sits in a plug on each pin (standing up on headers, pointing out of a part's side) and runs in one smooth outlined arch between them, lifted over anything in its way.
-- **Frosted glass theme:** a third theme next to light and dark. Panels are clear, untinted frosted glass with a thin light edge and white buttons, and the app window turns to acrylic so your desktop wallpaper shows through and supplies all the colour. Switch it with the theme button at the bottom of the sidebar (light → dark → glass). On Windows versions without acrylic, the glass sits on a plain dark background.
+- **Frosted glass theme:** a third theme next to light and dark. Panels are clear, untinted frosted glass with a thin light edge and white buttons, and the app window turns to acrylic so your desktop wallpaper shows through and supplies all the colour. Switch it with the theme button at the bottom of the sidebar (light → dark → glass). On Windows versions without acrylic, the glass sits on a plain dark background. Text on white selections, badges and ticks is dark so it stays readable, and the page behind a pop-up no longer shows through it.
+- **Project menu:** the “…” menu now opens on top of the cards below it, in every theme.
 
 ## 0.4.1
 
